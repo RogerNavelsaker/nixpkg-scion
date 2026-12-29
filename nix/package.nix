@@ -2,19 +2,19 @@
 
 rustPlatform.buildRustPackage rec {
   pname = "scion";
-  version = "0.1.0-d1f97548";
+  version = "0.1.0-5a19b631";
 
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "scion";
-    rev = "d1f975489ce1bb9ac35ad4d02db5623838e1849b";
-    hash = "sha256-fPhelhgIyEuVat7OOcgYrdSeGzpaMhfjUM36EsxiVNE=";
+    rev = "5a19b631d3da694ac27983f60f51507aa0995391";
+    hash = "sha256-9uH3Id6rqL5S+ODiz83xMF8AMuJauqb58xbqSgAg6L4=";
   };
 
   cargoLock = {
     lockFile = "${src}/Cargo.lock";
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-wQHFdILVUoFQxdPEGmbENCddlq0CMZJ1tJAcMNv+zpQ=";
+      "rhizome-0.1.0" = "sha256-JAcQPrMbQnxtHdPHMZTfaAinzIy+HXbPMYAPPqvLBhg=";
     };
   };
 
